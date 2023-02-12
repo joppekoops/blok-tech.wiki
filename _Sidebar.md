@@ -1,0 +1,5 @@
+## Concept
+* [Ideas & Concept](https://github.com/jkhvacmd209/blok-tech/wiki/Concept)
+* [Target Audience](https://github.com/jkhvacmd209/blok-tech/wiki/Audience)
+* [Job Stories](https://github.com/jkhvacmd209/blok-tech/wiki/Job-stories)
+* [Requirements](https://github.com/jkhvacmd209/blok-tech/wiki/Requirements)
