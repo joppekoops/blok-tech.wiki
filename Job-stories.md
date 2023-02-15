@@ -10,21 +10,21 @@ All my Jobs stories are features that really every mathing application is using 
 ### Look and Feel
 In every matching application you can look at **images** of what you are looking for. From *Tinder* to *Marktplaats* to *Funda*, everywhere you are searching through a list of images.
 
-|![Tinder swiping example](/assets/tinder-images.png)|
+|![Tinder swiping example](./assets/tinder-images.png)|
 |---|
 |*Bron: [https://en.wikipedia.org/wiki/Tinder_%28app%29](https://en.wikipedia.org/wiki/Tinder_%28app%29#/media/File:Tinder_screenshot.png)*|
 
-|![Marktplaats bicycle results example](/assets/marktplaats-image-list.png)|
+|![Marktplaats bicycle results example](./assets/marktplaats-image-list.png)|
 |---|
 |*Screenshot of Marktplaats results*|
 
-|![Funda results example](/assets/funda-image-list.png)|
+|![Funda results example](./assets/funda-image-list.png)|
 |---|
 |*Screenshot of Funda results*|
 
 Most applications also have some kind of **filter** to only show a certain kind of whatever you are looking for. Like when you are looking for a digital photo camera on marktplaats.
 
-|![Marktplaats filter for photo cameras](/assets/marktplaats-camera-filter.png)|
+|![Marktplaats filter for photo cameras](./assets/marktplaats-camera-filter.png)|
 |---|
 |*Screenshot Marktplaats filter for photo cameras*|
 
@@ -33,9 +33,9 @@ These options are mostly quite limited. So this might be something I can improve
 ### Nearby Locations
 If the thing you are looking for is something fysical or a person it is often easy if its location is nearby, of in a given location.
 
-|![Tinder location filter](/assets/tinder-location-filter.png)|
+|![Tinder location filter](./assets/tinder-location-filter.png)|
 |---|
-|*Bron: [https://www.unictool.com/change-location/tinder-location-wrong/](https://images.unictool.com/unictoolen/assets/article/tailorgo_article/tinder_search_distance.webp)*|
+|*Bron: [https://www.unictool.com/change-location/tinder-location-wrong/](https://images.unictool.com/unictoolen./assets/article/tailorgo_article/tinder_search_distance.webp)*|
 
 ### Contact with the person or owner
 Once you are matched to a person or something with an owner, you want to be able to contact that person. This is mosty done by simple sharing contact information, or a chat.
