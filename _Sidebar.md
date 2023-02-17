@@ -6,3 +6,6 @@
 
 ## Configuration
 * [Version Control](https://github.com/jkhvacmd209/blok-tech/wiki/Version-control)
+
+## Client Side
+* [Progressive Enhancement](https://github.com/jkhvacmd209/blok-tech/wiki/Enhancement)
