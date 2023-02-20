@@ -6,13 +6,7 @@ This is an explanation on how I version control my application. How I use branch
 
 - The **Testing Branch** is where new features are integrated and tested before they get merged with the main branch.
 
-- If you are working on a **new feature**, you need to create a new branch for that feature, naming it ```features/[feature_name]```
-
-- If you are fixing an **issue**, you need to create a new branch for that issue, naming it ```issues/[issue_id]```
-
-- If you are experimenting with something new, that won't be used for sure, you can create a branch called ```experimental/[experiment_name]```
-
-After a new feature is done, or an issue is solved, they can be merged with the testing branch. When the version in the testing branch is 100% working, it can be merged with the main branch.  
+After a new feature is done, or an issue is solved, they can be committed to the testing branch. When the version in the testing branch is 100% working, it can be merged with the main branch.  
   
   
 ## Committing
