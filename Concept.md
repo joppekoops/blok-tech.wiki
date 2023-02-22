@@ -1,8 +1,8 @@
 # Concept
 ## First Ideas
 * Matching Houses with people looking for housing.
-* Mathing people with video's they are interested in.
-* **Mathing recording locations with film ideas/location managers.**
+* Matching people with video's they are interested in.
+* **Matching recording locations with film ideas/location managers.**
 
 ## My Feature
 I will be working on a way to post location to the website. From simple form fields like a title and description to adding images.

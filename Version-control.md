@@ -18,6 +18,6 @@ After a new feature is done, or an issue is solved, they can be committed to the
 ## How I use git
 I use git in the terminal. When I need to write a commit message, it will open my text editor Sublime text. As soon as I close the text editor, the commit message will be saved.
 
-I have also tried using Sublime merge, but I could not get it to connect with Github.
+I have also tried using Sublime merge, but I could not get it to connect with GitHub.
 
-To connect to Github I use SSH.
+To connect to GitHub I use SSH.
