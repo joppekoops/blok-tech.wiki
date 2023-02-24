@@ -10,5 +10,7 @@
 ## Client Side
 * [Progressive Enhancement](https://github.com/jkhvacmd209/blok-tech/wiki/Enhancement)
 
+* [API's Research](https://github.com/jkhvacmd209/blok-tech/wiki/Api)
+
 ## Server Side
 * [Templating Engine](https://github.com/jkhvacmd209/blok-tech/wiki/Templating)
