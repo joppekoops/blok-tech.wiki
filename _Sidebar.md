@@ -6,6 +6,7 @@
 
 ## Configuration
 * [Version Control](https://github.com/jkhvacmd209/blok-tech/wiki/Version-control)
+* [Local Development Environment](https://github.com/jkhvacmd209/blok-tech/wiki/Local)
 
 ## Client Side
 * [Progressive Enhancement](https://github.com/jkhvacmd209/blok-tech/wiki/Enhancement)
