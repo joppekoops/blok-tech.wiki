@@ -1,8 +1,11 @@
 # Job Stories
-- **When I am looking for a location, I want to see what the location looks like, so I can find the right look and feel for my film.**
-- When I am looking for a location, I want to find locations nearby, so I don't have to travel far.
-- When I have found the correct location, I want to contact the owner, so I can book that location.
-- When I find fitting locations, I want to save them, so I can find them later.
+- **When a filmmaker is looking for a location, he wants to see what the location looks like, so he can find the right look and feel for his film.**
+
+- When a filmmaker is looking for a location, he wants to find locations nearby, so they don't have to travel far.
+
+- When a filmmaker has found the correct location, he wants to contact the owner, so he can book that location.
+
+- When a filmmaker finds fitting locations, he wants to save them, so he can find them later.
 
 ## Features from other matching applications
 All my Jobs stories are features that really every matching application is using in some way.
@@ -39,8 +42,6 @@ If the thing you are looking for is something physical or a person, it is often 
 
 ### Contact with the person or owner
 Once you are matched to a person or something with an owner, you want to be able to contact that person. This is mostly done by simple sharing contact information, or a chat.
-
-### Saving the things you found
 
 
 ## My Feature
