@@ -15,7 +15,7 @@ In every matching application, you can look at **images** of what you are lookin
 
 |![Tinder swiping example](./assets/tinder-images.png)|
 |---|
-|*Bron: [https://en.wikipedia.org/wiki/Tinder_%28app%29](https://en.wikipedia.org/wiki/Tinder_%28app%29#/media/File:Tinder_screenshot.png)*|
+|*Source: [https://en.wikipedia.org/wiki/Tinder_%28app%29](https://en.wikipedia.org/wiki/Tinder_%28app%29#/media/File:Tinder_screenshot.png)*|
 
 |![Marktplaats bicycle results example](./assets/marktplaats-image-list.png)|
 |---|
@@ -38,7 +38,7 @@ If the thing you are looking for is something physical or a person, it is often 
 
 |![Tinder location filter](./assets/tinder-location-filter.png)|
 |---|
-|*Bron: [https://www.unictool.com/change-location/tinder-location-wrong/](https://images.unictool.com/unictoolen./assets/article/tailorgo_article/tinder_search_distance.webp)*|
+|*Source: [https://www.unictool.com/change-location/tinder-location-wrong/](https://images.unictool.com/unictoolen./assets/article/tailorgo_article/tinder_search_distance.webp)*|
 
 ### Contact with the person or owner
 Once you are matched to a person or something with an owner, you want to be able to contact that person. This is mostly done by simple sharing contact information, or a chat.

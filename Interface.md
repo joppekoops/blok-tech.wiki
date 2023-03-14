@@ -1,5 +1,5 @@
 # Interface
-To make the form for posting advertisements I had to think about what data I need for an advertisement.
+To make the form for posting advertisements, I had to think about what data I need for an advertisement.
 Since there is a lot of data for the user to fill in, I split the form up in smaller sections. The user will be able to go through each step using next and previous buttons.
 
 **The steps will be:**

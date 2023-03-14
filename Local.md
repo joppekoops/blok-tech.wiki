@@ -10,7 +10,7 @@ With the colour scheme, it is the same. I use the standard *Monokai* scheme just
 
 ## Extensions
 
-I find it a bit annoying that all the extensions everybody at school recommends are for visual studio code and I always have to find something that does a similar thing, but I find Sublime has a lot of useful extensions as well.
+I find it a bit annoying that all the extensions everybody at school recommends are for *Visual Studio Code*, and I always have to find something that does a similar thing. But I find *Sublime* has a lot of useful extensions as well.
 
 I did install a few extensions for *Sublime* with the package manager.
 
@@ -32,5 +32,5 @@ I did install a few extensions for *Sublime* with the package manager.
 
 
 ## Command Line Interface
-![macos terminal in blok tech folder](./assets/terminal.png)
-In the macOS terminal, I use the *Homebrew* colour scheme, just because it looks cool. I did write a little bit of code in my ```.bashrc``` file to show the current directory and the current git branch in the prompt.
+![MacOS terminal in 'blok tech' folder](./assets/terminal.png)
+In the macOS terminal, I use the *Homebrew* colour scheme, just because it looks cool. I did write a bit of code in my ```.bashrc``` file to show the current directory and the current git branch in the prompt.

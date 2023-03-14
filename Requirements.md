@@ -1,7 +1,7 @@
 # Requirements List
-To know what the application needs to meet the requirements of the users, it is a good idea to make a requirements list before you start building. Afterward you can check if the application meets these requirements.
+To know what the application needs to meet the requirements of the users, it is a good idea to make a requirements list before you start building. Afterwards you can check if the application meets these requirements.
 
-In the priority column I give each requirement a priority. **Must have** is necessary for the application to work properly, **Should have** is something that is not necessary but makes the user experience much better and **Could have** is something that would be nice if it is included.
+In the priority column, I give each requirement a priority. **Must have** is necessary for the application to work properly, **Should have** is something that is not necessary but makes the user experience much better, and **Could have** is something that would be nice if it is included.
 
 |Requirement|Priority|
 |---|---|
