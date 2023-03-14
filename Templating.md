@@ -22,3 +22,8 @@ Handlebars has helped me to write less HTML code by using templates. I only used
 
 I liked the simple syntax and it's file structure. This made the more difficult installation worth it.
 It's a pity that autocomplete and *Emmet* don't understand what is going on and break the experience.
+
+## Sources
+- Salvino D'sa. (2021, November 14) TypeError: handlebars is not a function. Stack Overflow https://stackoverflow.com/a/69962894
+
+- Handlebars. (2021, December 21) Built-in Helpers. HandlebarsJS. https://handlebarsjs.com/guide/builtin-helpers.html

@@ -186,3 +186,8 @@ The labels are even in the correct place, because I used a `<div class='input'><
 ## Browser Support
 With browser support, it is also kind of progressively enhanced. Firefox gives the best experience, and Chrome does not place the form control buttons above the mobile keyboard. But that is the only problem I could find, so I am very happy with this.
 
+## Sources
+- gskinner. (n.d.) email address validation. regexr https://regexr.com/3e48o
+
+- Maycow Moura (2014, November 13) Concrete JavaScript regular expression for accented characters (diacritics). Stack Overflow. https://stackoverflow.com/a/26900132
+

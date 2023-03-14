@@ -12,4 +12,4 @@ So these are all details that need to be present in the concept.
 
 
 ## Sources
-Merle Becker. (2022, February 25). WHAT DOES A LOCATION MANAGER DO?- How To Become A Location Manager - Filmmaking 101 [Video]. YouTube. https://www.youtube.com/watch?v=FHVawY2cmhw
+- Merle Becker. (2022, February 25). WHAT DOES A LOCATION MANAGER DO?- How To Become A Location Manager - Filmmaking 101 [Video]. YouTube. https://www.youtube.com/watch?v=FHVawY2cmhw

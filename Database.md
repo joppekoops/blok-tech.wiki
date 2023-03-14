@@ -35,3 +35,6 @@ collection.insertOne({
 ```
 
 This way when I get the data back I always get the same usable format.
+
+## Sources
+- PedroTech (2021) Uploading Images with Multer | NodeJS and ExpressJS [video]. YouTube. https://www.youtube.com/watch?v=wIOpe8S2Mk8 
