@@ -5,6 +5,8 @@ This means you start with just HTML, then add the CSS and finish by adding JavaS
 ## My component
 For 'blok tech' I am focussing on making it possible to post an advertisement. To do this, the user will need to use some kind of form. That is the part that I want to progressively enhance.
 
+If you want to read more about my component and how it is progressively enhanced, you can read [Client-Side Component](https://github.com/joppekoops/blok-tech/wiki/Component)
+
 ## Inspiration
 I know *Marktplaats* has a pretty good experience for posting an advertisement, but unfortunately it quickly breaks down when I remove the JavaScript. The first step is already impossible.
 
