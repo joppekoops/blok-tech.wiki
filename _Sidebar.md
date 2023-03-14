@@ -17,3 +17,4 @@
 
 ## Server Side
 * [Templating Engine](https://github.com/joppekoops/blok-tech/wiki/Templating)
+* [Database Structure](https://github.com/joppekoops/blok-tech/wiki/Database)
