@@ -1,6 +1,6 @@
 # Progressive Enhancement
 Progressive enhancement makes sure a webpage is still usable when styles or scripts stop working for some reason. This also ensures that the site is more accessible.
-This means you start with just HTML, then add the CSS and finish by adding JS where necessary.
+This means you start with just HTML, then add the CSS and finish by adding JavaScript where necessary.
 
 ## My component
 For 'blok tech' I am focussing on making it possible to post an advertisement. To do this, the user will need to use some kind of form. That is the part that I want to progressively enhance.
@@ -40,13 +40,3 @@ Without styles, it technically still works, but it is pretty much unusable.
 
 ## Server Side vs. Client Side
 I think a lot of things that can be done with JavaScript in the browser, might be better to do with *Node.js* in the backend. This way, if JavaScript gets disabled, the page is still working.
-
-For now, I don't really know what is possible where, so I might change this later.
-
-## API's
-When a user posts a location to my application, it makes sense to fill in the location data. To help the user with this, I could maybe use the Google Maps API.
-Here again I don't know yet what is possible.
-
-## What if JavaScript is disabled?
-Right now, I have already made an input method for uploading images. When the JavaScript gets disabled, the experience is a bit different, but still very usable.
-So I think it will be possible to make the whole post form work with and without JavaScript.

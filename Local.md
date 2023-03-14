@@ -1,16 +1,34 @@
 # Local Development Environment
 
+## Code Editor
+
 ![sublime text editor with code](./assets/sublime-text.png)
 
-For my code editor, I use *Sublime Text*. It is what I started using 4 years before I started with CMD. I have not tried any other editors, because *Sublime* works fine for me. I am now used to *Sublime*, so it is also harder to switch now. With the colour scheme, it is the same. I use the standard *Monokai* scheme just because it is the standard. If I would switch now, it would make it harder to find pieces of code, because they would have a different colour.
+For my code editor, I use *Sublime Text*. It is what I started using 4 years before I started with CMD. I have not tried any other editors, because *Sublime* works fine for me. I am now used to *Sublime*, so it is also harder to switch now. 
 
-I did install a few extensions for *Sublime* with the package manager (I think it works with NPM in the background).
+With the colour scheme, it is the same. I use the standard *Monokai* scheme just because it is the standard. If I would switch now, it would make it harder to find pieces of code, because they would have a different colour.
+
+## Extensions
+
+I find it a bit annoying that all the extensions everybody at school recommends are for visual studio code and I always have to find something that does a similar thing, but I find Sublime has a lot of useful extensions as well.
+
+I did install a few extensions for *Sublime* with the package manager.
 
 - I have ***A File Icon*** to give me icons in the sidebar.
-- ***Emmet*** for writing HTML. I have it turned off in CSS, because it does not work in combination with the autocomplete I have.
-- For autocomplete, I use ***Tabnine***. I think it works just like *Copilot*, and autocompletes with the help of AI.
-- I use a package called ***HTML-CSS-JS Prettify*** to format my code as I save it. Just like *Prettier* for *VS Code*.
+
+<img src="./assets/file-icon.png" width="200">
+
+- ***Emmet*** for writing HTML more efficiently.
+
+- For autocomplete, I use ***Tabnine***. I think it works just like *Copilot*, and autocompletes with the help of AI. It works especially well with JavaScript.
+
+<img src="./assets/tabnine.png" width="400">
+
+- I use a package called ***HTML-CSS-JS Prettify*** to format my code as I save it.
+
 - Finally, I use a plug-in to run ***ESLint*** from the menus of *Sublime*.
+
+(More on these last two in [Linters & Formatters](https://github.com/joppekoops/blok-tech/wiki/Linters))
 
 
 ## Command Line Interface

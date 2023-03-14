@@ -32,6 +32,66 @@ autocomplete.addListener('place_changed', () => {
 ```
 
 ## Web API's
-For web API's I looked at the *Mozilla Developer Network* (MDN) documentation. I realized I was already using the file API with my file input to display the images to the user. I did find that the input supports inputting multiple files, so I might remake my file input to use just one ```<input type=file>``` element.
+For web API's I looked at the *Mozilla Developer Network* (MDN) documentation. 
 
-I don't know if I will get this far, but the fetch API could be useful to send the form without reloading the page. This way, the user does not lose data until it is certain that the data is saved in the database.
+### File API
+I realized I was already using the file API with my file input to display the images to the user. I did find that the input supports inputting multiple files, so I am going to remake my file input to use just one ```<input type=file>``` element.
+
+**The code before where I used multiple inputs:**
+
+```html
+<fieldset id="images">
+	<legend>Upload afbeeldingen</legend>
+	<input type="file" required >
+	<input type="file" required>
+	<input type="file" required>
+	<input type="file" required>
+	<input type="file" required>
+</fieldset>
+```
+
+**Now I use just one input:**
+
+```html
+<div class="form-group">
+	<label for="images">Voeg afbeeldingen toe</label>
+	<div class="input file-input">
+		<div class="image-list"></div>
+		<input type="file" name="images" id="images" multiple accept="image/">
+	</div>
+	<p>Voeg zowel foto's toe van de gehele locatie als van belangrijke detail.</p>
+</div>
+```
+
+With file API in javascript I add the images to an array and display them in the ```<div class="image-list"></div>```.
+
+```js
+uploadInput.addEventListener('change', () => {
+
+	if (uploadInput.files.length == 0) {
+		return
+	}
+
+	for (let i = 0; i < uploadInput.files.length; i++) {
+		images.push(uploadInput.files[i])
+	}
+})
+```
+
+
+### fetch API
+I also use the fetch API to send my form data to the server. To make sure the form still works without javascript I used the default elements such as the submit button and disabled their default action with javascript. You can read more about this on [Client-Side Component](https://github.com/joppekoops/blok-tech/wiki/Component)
+
+```js
+fetch(endPoint, {
+	method: 'POST',
+	headers: {
+		Accept: 'application/json'
+	},
+	body: formData
+}).then(response => response.json()).then(data => {
+	if(data.success) {
+		submitButton.classList.remove('loading')
+	}
+})
+```
